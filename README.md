@@ -19,19 +19,23 @@ A fully functional interactive sales analytics dashboard built with **Python**, 
 
 ## 🚀 How to Run
 
-1. **Install Dependencies**:
+1. **Install dependencies:**
    ```bash
    pip install -r requirements.txt
    ```
 
-2. **Run the Application**:
-   ```bash
-   streamlit run financial_app.py
+2. **Set admin passwords:** create a file `.streamlit/secrets.toml` and add:
+   ```toml
+   admin_password = "choose-your-password"
+   manager_password = "choose-another-password"
    ```
 
-3. **Login Credentials**:
-   - **Username**: `admin` | **Password**: `1234`
-   - **Username**: `manager` | **Password**: `sales123`
+3. **Run the application:**
+   ```bash
+   streamlit run app.py
+   ```
+
+4. **Login:** use username `admin` or `manager` with the password you set in `secrets.toml`.
 
 ## 📂 Project Structure
 - `app.py`: Main entry point and UI layout.
