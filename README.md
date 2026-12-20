@@ -43,7 +43,7 @@ A fully functional interactive sales analytics dashboard built with **Python**, 
 - `auth.py`: Session management and authentication logic.
 - `requirements.txt`: Project dependencies.
 - `Supermart Grocery Sales - Retail Analytics Dataset.csv`: Source dataset.
-- - `generate_dataset.py`: Script that generates the synthetic Electronics Store dataset (5,000 rows, seed 42).
+- `generate_dataset.py`: Script that generates the synthetic Electronics Store dataset (5,000 rows, seed 42).
 - `Electronics Store Sales - Retail Analytics Dataset.csv`: Generated dataset.
 
 > Note: The Supermarket dataset is from Kaggle. The Electronics dataset is synthetically generated for demonstration.
